@@ -1,3 +1,6 @@
+# 🚀 This project was built as part of my Cloud & DevOps learning journey.
+
+
 # 🐳 Dockerized Web Application Deployed on AWS EC2
 
 This project demonstrates how to containerize a simple web application using **Docker** and deploy it on an **AWS EC2** instance.  
